@@ -187,7 +187,7 @@ int main(int argc, char** argv)
 
   // Check the modified configuration.
   if (!validate_du_low_appconfig(du_low_cfg) || !o_du_app_unit->on_configuration_validation()) {
-    report_error("Invalid configuration detected.\n");
+    report_error("Invalid du_low configuration detected.\n");
   }
 
   // Set up logging.

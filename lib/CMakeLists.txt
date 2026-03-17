@@ -18,8 +18,8 @@
 # and at http://www.gnu.org/licenses/.
 #
 
-# Do not build by default.
-set_directory_properties(PROPERTIES EXCLUDE_FROM_ALL TRUE)
+# Do not build by default. Set to FALSE to build gnb splits
+set_directory_properties(PROPERTIES EXCLUDE_FROM_ALL FALSE)
 
 add_subdirectory(asn1)
 add_subdirectory(cu_cp)

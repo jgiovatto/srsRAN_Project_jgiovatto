@@ -254,7 +254,7 @@ int main(int argc, char** argv)
   // Check the modified configuration.
   if (!validate_cu_appconfig(cu_cfg) || !o_cu_cp_app_unit->on_configuration_validation() ||
       !o_cu_up_app_unit->on_configuration_validation(not cu_cfg.trace_cfg.filename.empty())) {
-    report_error("Invalid configuration detected.\n");
+    report_error("Invalid cu configuration detected.\n");
   }
 
   // Set up logging.

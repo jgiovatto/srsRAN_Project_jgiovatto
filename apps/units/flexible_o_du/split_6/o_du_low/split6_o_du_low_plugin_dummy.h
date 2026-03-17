@@ -36,7 +36,7 @@ public:
   void on_parsing_configuration_registration(CLI::App& app) override {}
 
   // See interface for documentation.
-  bool on_configuration_validation() const override { return false; }
+  bool on_configuration_validation() const override { report_error("o_du_low split6_o_du_low_plugin_dummy \n"); return false; } // added error log
 
   // See interface for documentation.
   void on_loggers_registration() override {}

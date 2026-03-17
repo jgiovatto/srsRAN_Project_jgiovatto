@@ -18,7 +18,7 @@
 # and at http://www.gnu.org/licenses/.
 #
 
-# Do not build by default.
+# Do not build by default. Set to FALSE to build gnb splits
 set_directory_properties(PROPERTIES EXCLUDE_FROM_ALL TRUE)
 
 add_subdirectory(flexible_o_du)

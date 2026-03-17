@@ -70,6 +70,6 @@ foreach (NAME LIB IN ZIP_LISTS EXTENSIONS LIBRARIES)
     set_target_properties(${NAME} PROPERTIES
             RUNTIME_OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/../${NAME}"   # Path to the binary.
             RUNTIME_OUTPUT_NAME "gnb"                                           # Binary name.
-            EXCLUDE_FROM_ALL 1)                                                 # Do not build by default.
+            EXCLUDE_FROM_ALL FALSE)                                             # Do not build by default. Set to FALSE to build splits
     notify_binary_target(${NAME})
 endforeach ()

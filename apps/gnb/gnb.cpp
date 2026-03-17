@@ -288,7 +288,7 @@ int main(int argc, char** argv)
       !o_du_app_unit->on_configuration_validation() ||
       !validate_plmn_and_tacs(o_du_app_unit->get_o_du_high_unit_config().du_high_cfg.config,
                               o_cu_cp_app_unit->get_o_cu_cp_unit_config().cucp_cfg)) {
-    report_error("Invalid configuration detected.\n");
+    report_error("Invalid gnb configuration detected.\n");
   }
 
   // Set up logging.
